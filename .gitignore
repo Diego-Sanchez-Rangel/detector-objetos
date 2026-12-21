@@ -1,0 +1,23 @@
+# Entorno y caché
+entorno/
+venv/
+.venv/
+__pycache__/
+
+# Datos, fotos personales y modelos
+dataset/
+dataset_anterior/
+fotos/
+pruebas/
+capturas/
+evidencias/
+_cache_openimages/
+runs/
+*.pt
+*.cache
+*.zip
+
+# Reporte escolar (puede incluir matrícula y nombre del profesor)
+generar_reporte.py
+*.docx
+*.pdf
